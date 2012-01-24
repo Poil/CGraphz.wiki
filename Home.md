@@ -1,5 +1,5 @@
-# Installation
-## Ubuntu
+# CGraphz
+## Installation on Ubuntu
 ### Apache MysqL PHP
 > aptitude install mysql-server mysql-client php5 libapache2-mod-php5 php5-mysql
 ### Clone Git
@@ -11,5 +11,16 @@
 > source /var/www/CGraphz/sql/cgraphz.sql
 #### Configuration
 Edit /var/www/CGraphz/config/config.php
-Open your webbrowser and goto http://localhost/CGraphz
 
+## Add your first server
+1. Open your webbrowser and goto http://localhost/CGraphz
+ * Login : admin
+ * Password : passwd
+
+1. Goto Administration / Serveurs
+ * Add servers, you can enter a description
+1. Goto Administration / Projets
+ * Add a new project
+ * Click on the new project
+ * Put some servers in this project
+ * Add the admin group
