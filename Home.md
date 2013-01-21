@@ -8,7 +8,7 @@
 ### Post Installation
 #### MySQL
     mysql -u root -p
-    source /var/www/CGraphz/sql/cgraphz.sql
+    source /var/www/CGraphz/sql/initial_cgraphz_1.51.sql
 #### Configuration
 Edit /var/www/CGraphz/config/config.php
 
