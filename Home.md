@@ -15,7 +15,7 @@ Edit /var/www/CGraphz/config/config.php
 ## Add your first server
 1. Open your webbrowser and goto http://localhost/CGraphz
  * Login : admin
- * Password : passwd
+ * Password : pass
 
 1. Goto Administration / Serveurs
  * Add servers, you can enter a description
