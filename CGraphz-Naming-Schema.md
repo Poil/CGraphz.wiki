@@ -11,9 +11,13 @@ With these parts the Naming Schema is now :
 - type instance (optional) 
 You can enable or disable in the configuration file (config/config.php) these parts by editing a regular expression
 Example (Default for Type Category) :
-`$CONFIG['plugin_tcategory']='/^(GenericJMX|elasticsearch|P2000)$/';`
+```php
+$CONFIG['plugin_tcategory']='/^(GenericJMX|elasticsearch|P2000)$/';
+```
 Example2 (Default for Plugin Category) :
-`$CONFIG['plugin_pcategory']='/^(GenericJMX|varnish|curl_json|curl|curl_xml|P2000|tcpconns)$/';`
+```php
+$CONFIG['plugin_pcategory']='/^(GenericJMX|varnish|curl_json|curl|curl_xml|P2000|tcpconns)$/';
+```
 
 CGraphz by default group RRD by Plugin-PluginInstance/Type  (Plugin-PluginInstance/Type-TypeCategory for plugin where TypeCategory is setted)
 
