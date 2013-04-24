@@ -25,10 +25,10 @@ Exemple of usage of pluginCategory (see curl_json) : http://web.quakelive.fr/CGr
 
 ## Libvirt
 I like to have my libvirt guest in the same page as my hypervisor, so I used this configuration. 
-`<Plugin libvirt>`
-`        Connection "qemu:///system"`
-`        RefreshInterval 60`
-`        HostnameFormat hostname:name`
-`</Plugin>`
+```<Plugin libvirt>
+        Connection "qemu:///system"
+        RefreshInterval 60
+        HostnameFormat hostname:name
+</Plugin>```
 
 Exemple of usage of libvirt hypervisor:guest : http://web.quakelive.fr/CGraphz/index.php?module=dashboard&component=view&f_id_config_project=1&f_id_config_environment=0&f_id_config_server=5
