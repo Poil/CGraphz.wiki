@@ -3,3 +3,4 @@
 - Secondly see the [Installation Guide](wiki/Installation-Guide)
 - Perhaps you want to see some advanced manuals :
  - [Naming Schema](wiki/CGraphz Naming Schema)
+ - [Examples of GenericJMX configuration which use PluginCategory/TypeCategory](wiki/GenericJMX)
