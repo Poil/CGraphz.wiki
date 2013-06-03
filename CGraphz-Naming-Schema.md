@@ -30,7 +30,7 @@ I used it for custom plugins (ex: ElasticSearch P2000), for GenericJMX, curl and
 Exemple of usage of pluginCategory (see curl_json) : http://web.quakelive.fr/CGraphz/index.php?module=dashboard&component=view&f_id_config_project=1&f_id_config_environment=0&f_id_config_server=6
 
 ## Libvirt
-I like to have my libvirt guest in the same page as my hypervisor, so I used this configuration. 
+I like to have my libvirt guest in the same page as my hypervisor, so I'm using this configuration. 
 ```xml
 <Plugin libvirt>
         Connection "qemu:///system"
