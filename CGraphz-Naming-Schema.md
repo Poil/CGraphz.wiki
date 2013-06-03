@@ -9,6 +9,7 @@ With these parts the Naming Schema is now :
 - type
 - type category (custom optional)
 - type instance (optional) 
+
 You can enable or disable in the configuration file (config/config.php) these parts by editing a regular expression
 
 Example (Default for Type Category) :
