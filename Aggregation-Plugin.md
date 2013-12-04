@@ -49,11 +49,11 @@ If you only use an "all match regex" (see Admin/Filters) you don't need to do so
 
 In other way, you need to add some filter to group your aggregation PluginCategory with his matching Plugin; The best way to do it (I think) is :
 1. Create a new filter
- * Naming (Description) it *Plugin_aggr*, exemple cpu_aggr
- * Plugin : aggregation
- * PluginInstance : Plugin.*, exemple cpu.*
- * Type : like your plugin, generally \w+
- * TypeInstance : like your plugin, generally .*
+ * Naming (Description) it *Plugin_aggr*, exemple `cpu_aggr`
+ * Plugin : `aggregation`
+ * PluginInstance : `Plugin.*`, exemple `cpu.*`
+ * Type : like your plugin, generally `\w+`
+ * TypeInstance : like your plugin, generally `.*`
  * Displayed order it at the same level as your plugin : default value for cpu is 3
 1. Go to permissions/groups
  * Add this filter to all group you want
