@@ -37,7 +37,7 @@ Aggregation plugin is a cool feature that come with Collectd 5.2.
     </Plugin>
 
 
-## Now we have somes rrds :
+## Now we have some rrds :
 
     aggregation-cpu-average
     aggregation-cpu-sum
