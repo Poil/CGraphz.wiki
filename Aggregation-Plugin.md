@@ -47,7 +47,7 @@ Aggregation plugin is a cool feature that come with Collectd 5.2.
 ## Configure CGraphz
 If you only use an "all match regex" (see Admin/Filters) you don't need to do something.
 
-In other way, you need to add some filter to group your aggregation PluginCategory with his matching Plugin; The best way to do it (I think) is :
+In other way, you need to add some filters to group your aggregation PluginCategory with his matching Plugin; The best way to do this (I think) is :
 1. Create a new filter
  * Naming (Description) it `Plugin_aggr`, exemple `cpu_aggr`
  * Plugin : `aggregation`
