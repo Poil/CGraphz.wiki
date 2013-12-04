@@ -4,5 +4,5 @@
 - Perhaps you want to see some advanced manuals :
  - [Naming Schema](wiki/CGraphz Naming Schema)
  - [Examples of GenericJMX configuration which use PluginCategory/TypeCategory](wiki/GenericJMX)
- - [Agreggation Plugin](Agreggation Plugin)
+ - [Aggregation Plugin](Aggregation Plugin)
 
