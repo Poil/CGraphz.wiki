@@ -55,6 +55,8 @@ In other way, you need to add some filter to group your aggregation PluginCatego
  * Type : like your plugin, generally `\w+`
  * TypeInstance : like your plugin, generally `.*`
  * Displayed order it at the same level as your plugin : default value for cpu is `3`
+
 1. Go to permissions/groups
  * Add this filter to all group you want
+
 And voilà !
