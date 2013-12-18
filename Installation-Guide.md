@@ -4,13 +4,15 @@
     aptitude install mysql-server mysql-client php5 libapache2-mod-php5 php5-mysql
 ### Clone Git
     cd /var/www/
-    git clone http://github.com/Poil/CGraphz.git
+    wget https://github.com/Poil/CGraphz/archive/v2.10alpha7.tar.gz
+    # or git clone http://github.com/Poil/CGraphz.git
 ### Post Installation
 #### MySQL
     mysql -u root -p
-    source /var/www/CGraphz/sql/initial_cgraphz_1.51.sql
+    source /var/www/CGraphz/sql/initial_cgraphz_2.10.sql
 #### Configuration
 Edit /var/www/CGraphz/config/config.php
+Edit /var/www/CGraphz/config/databases.ini.php
 
 ## Add your first server
 1. Open your webbrowser and goto http://localhost/CGraphz
