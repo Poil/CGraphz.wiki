@@ -1,0 +1,6 @@
+## 2.10
+- ADD : configure collectd_version per server
+- CHG : better admin (confirm on delete, cascading delete, redirect to "add element" after a delete)
+- CHG : Switch to another PDO class
+- CHG : Split databasae configuration from config.php (I need to continue to split this big configuration file)
+- and more (check commit logs)
