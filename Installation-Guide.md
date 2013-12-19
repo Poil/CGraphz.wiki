@@ -1,10 +1,10 @@
 # CGraphz
 ## Installation on Ubuntu
-### Apache MysqL PHP
+### Apache MySQL PHP
     aptitude install mysql-server mysql-client php5 libapache2-mod-php5 php5-mysql
 ### Clone Git
     cd /var/www/
-    wget https://github.com/Poil/CGraphz/archive/v2.10alpha7.tar.gz
+    wget https://github.com/Poil/CGraphz/archive/v2.10beta1.tar.gz
     # or git clone http://github.com/Poil/CGraphz.git
 ### Post Installation
 #### MySQL
