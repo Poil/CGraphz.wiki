@@ -3,4 +3,8 @@
 - CHG : better admin (confirm on delete, cascading delete, redirect to "add element" after a delete)
 - CHG : Switch to another PDO class
 - CHG : Split databasae configuration from config.php (I need to continue to split this big configuration file)
+- CHG : New multiselect library
+- CHG : Update JQuery libraries
+- CHG : Better CSS
 - and more (check commit logs)
+- FIX : Zooming error in some case
