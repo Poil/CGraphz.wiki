@@ -1,4 +1,5 @@
 ## 2.10
+- FIX : Zooming error in some case
 - ADD : configure collectd_version per server
 - CHG : better admin (confirm on delete, cascading delete, redirect to "add element" after a delete)
 - CHG : Switch to another PDO class
@@ -7,4 +8,3 @@
 - CHG : Update JQuery libraries
 - CHG : Better CSS
 - and more (check commit logs)
-- FIX : Zooming error in some case
