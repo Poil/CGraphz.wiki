@@ -1,7 +1,7 @@
-## 2.20
+# 2.20
 - ADD : Support SSC Serv (Windows collecter) format (Memory, Disk)
 - Fix : Filename with special characters wasn't graph
-## 2.10
+# 2.10
 - FIX : Zooming error in some case
 - ADD : configure collectd_version per server
 - CHG : better admin (confirm on delete, cascading delete, redirect to "add element" after a delete)
