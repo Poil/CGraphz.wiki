@@ -1,4 +1,4 @@
-* Rewrite CSS (via a Bootstrap ?)
+* Rewrite CSS (via a Bootstrap ?) : DONE 28/08/2014 !
 * Full POO
 * True Dynamic Dashboard
 * SOAP/Rest Api
