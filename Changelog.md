@@ -1,3 +1,14 @@
+## 2.40
+- Chg : Bootstraping
+- Chg : New admin
+- Chg : New navigation bars
+
+## 2.30
+- Chg : Plugin definition are now in JSON (backport all changes from CGP)
+- Chg : Support for SSC Serv and Collectd 4/5, now really better than how I made it in 2.20
+- Fix : Add dynamic datetime refresh on zooming graph
+- Fix : Check github
+
 ## 2.20
 - ADD : Support SSC Serv (Windows collecter) format (Memory, Disk)
 - Fix : Filename with special characters wasn't graph
