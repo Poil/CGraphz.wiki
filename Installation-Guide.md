@@ -9,7 +9,10 @@
 ### Post Installation
 #### MySQL
     mysql -u root -p
-    source /var/www/CGraphz/sql/initial_cgraphz_2.20.sql
+    create database 'cgraphz';
+    source /var/www/CGraphz/sql/initial_cgraphz_2.20.sql;
+    source /var/www/CGraphz/sql/initial_cgraphz_2.20_patch.sql;
+
 #### Configuration
 Edit /var/www/CGraphz/config/config.php
 Edit /var/www/CGraphz/config/databases.ini.php
