@@ -24,6 +24,7 @@ Edit /var/www/CGraphz/config/databases.ini.php
 
 1. Goto Administration / Serveurs
  * Add servers, you can enter a description
+
 1. Goto Administration / Projets
  * Click on the project "test"
  * Put some servers in this project
