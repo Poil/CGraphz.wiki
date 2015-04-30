@@ -29,4 +29,5 @@ Edit /var/www/CGraphz/config/databases.ini.php
  * Click on the project "test"
  * Put some servers in this project
  * Add the admin group to the permissions tab
+
 1. You can now go on dashboard and view your RRDs
