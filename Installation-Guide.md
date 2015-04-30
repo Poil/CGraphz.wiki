@@ -5,7 +5,7 @@
 ### Clone Git
     cd /var/www/
     wget https://github.com/Poil/CGraphz/archive/v2.43.tar.gz
-    # or git clone http://github.com/Poil/CGraphz.git
+    # or git clone http://github.com/Poil/CGraphz.git && git checkout 2.40
 ### Post Installation
 #### MySQL
     mysql -u root -p
