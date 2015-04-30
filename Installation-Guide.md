@@ -22,7 +22,7 @@ Edit /var/www/CGraphz/config/databases.ini.php
  * Login : admin
  * Password : pass
 
-1. Goto Administration / Serveurs
+1. Goto Administration / Servers
  * Add servers, you can enter a description
 
 1. Goto Administration / Projets
