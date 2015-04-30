@@ -4,12 +4,12 @@
     aptitude install mysql-server mysql-client php5 libapache2-mod-php5 php5-mysql
 ### Clone Git
     cd /var/www/
-    wget https://github.com/Poil/CGraphz/archive/v2.10beta4.tar.gz
+    wget https://github.com/Poil/CGraphz/archive/v2.43.tar.gz
     # or git clone http://github.com/Poil/CGraphz.git
 ### Post Installation
 #### MySQL
     mysql -u root -p
-    source /var/www/CGraphz/sql/initial_cgraphz_2.10.sql
+    source /var/www/CGraphz/sql/initial_cgraphz_2.20.sql
 #### Configuration
 Edit /var/www/CGraphz/config/config.php
 Edit /var/www/CGraphz/config/databases.ini.php
